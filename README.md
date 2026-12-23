@@ -1,1 +1,1 @@
-Добавление файла README
+ignore it
